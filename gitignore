@@ -1,0 +1,25 @@
+# Jupyter artefacts
+.ipynb_checkpoints/
+*.pyc
+__pycache__/
+
+# Data (large files — do not commit raw CSVs)
+data/*.csv
+data/*.pkl
+
+# Model weights
+*.pt
+*.pth
+
+# Environment
+.env
+*.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output images are committed (small PNGs)
+# outputs/ is tracked
